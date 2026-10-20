@@ -1,6 +1,6 @@
 # Funktionsanforderungen
 
-Document ID: HWI4U-WIKI-FEATURES · Version: 1 · 2026-10-20
+Document ID: HWI4U-WIKI-FEATURES · Version: 2 · 2026-10-20
 
 [Project](https://github.com/users/aniziusz/projects/1) · [Issues](https://github.com/aniziusz/hwi4u/issues) · [Tracking guide](https://github.com/aniziusz/hwi4u/wiki/Tracking-de)
 
@@ -57,5 +57,6 @@ Document ID: HWI4U-WIKI-FEATURES · Version: 1 · 2026-10-20
 | FR-049 | Weboberfläche für HWI4U untersuchen und vorbereiten | Backlog | [#54](https://github.com/aniziusz/hwi4u/issues/54) |
 | FR-050 | Basis-/Detailansicht mit abgestimmten Eigenschaftsprioritäten | Backlog | [#55](https://github.com/aniziusz/hwi4u/issues/55) |
 | FR-051 | Mehrere Tags je Gerät | Backlog | [#56](https://github.com/aniziusz/hwi4u/issues/56) |
+| FR-052 | Speichern und Verwerfen im Vollfenster-Editor neu platzieren | Backlog | [#58](https://github.com/aniziusz/hwi4u/issues/58) |
 
 Öffentlicher Snapshot. Arbeitsstatus in Issues/Projects; aktualisierte Markdown-/JSON-Kopien für Offline-Nutzung exportieren. Priorität/Zielversion nicht abgeleitet. Private Projektunterlagen nicht veröffentlicht.

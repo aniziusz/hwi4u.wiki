@@ -10,3 +10,5 @@
 - [Source](https://github.com/aniziusz/hwi4u)
 
 - [Screenshots](https://github.com/aniziusz/hwi4u/wiki/Screenshots-en)
+
+- [Windows main repair](https://github.com/aniziusz/hwi4u/wiki/Windows-initialization-en)

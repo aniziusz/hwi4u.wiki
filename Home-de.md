@@ -1,6 +1,6 @@
 # HWI4U-Dokumentation
 
-Document ID: HWI4U-WIKI-HOME · Version: 2 · 2026-10-20
+Document ID: HWI4U-WIKI-HOME · Version: 3 · 2026-10-20
 
 [English](https://github.com/aniziusz/hwi4u/wiki/Home-en) · [Deutsch](https://github.com/aniziusz/hwi4u/wiki/Home-de) · [Magyar](https://github.com/aniziusz/hwi4u/wiki/Home-hu)
 
@@ -34,3 +34,5 @@ Navigationsbaum hebt die ausgewählte Kachel hervor; Felder nutzen die verfügba
 [![HWI4U 0.18.0 — fictional demonstration](https://raw.githubusercontent.com/wiki/aniziusz/hwi4u/images/hwi4u-0.18.0-desktop.png)](https://raw.githubusercontent.com/wiki/aniziusz/hwi4u/images/hwi4u-0.18.0-desktop.png)
 
 [HWI4U-Bildschirmfotos](https://github.com/aniziusz/hwi4u/wiki/Screenshots-de)
+
+[Windows-Initialisierungsreparatur für main (0.13.1/Schema21)](https://github.com/aniziusz/hwi4u/wiki/Windows-initialization-de)

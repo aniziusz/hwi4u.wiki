@@ -1,6 +1,6 @@
 # HWI4U documentation
 
-Document ID: HWI4U-WIKI-HOME · Version: 2 · 2026-10-20
+Document ID: HWI4U-WIKI-HOME · Version: 3 · 2026-10-20
 
 [English](https://github.com/aniziusz/hwi4u/wiki/Home-en) · [Deutsch](https://github.com/aniziusz/hwi4u/wiki/Home-de) · [Magyar](https://github.com/aniziusz/hwi4u/wiki/Home-hu)
 
@@ -34,3 +34,5 @@ The section tree highlights the selected tile while the fields arrange across th
 [![HWI4U 0.18.0 — fictional demonstration](https://raw.githubusercontent.com/wiki/aniziusz/hwi4u/images/hwi4u-0.18.0-desktop.png)](https://raw.githubusercontent.com/wiki/aniziusz/hwi4u/images/hwi4u-0.18.0-desktop.png)
 
 [HWI4U screenshots](https://github.com/aniziusz/hwi4u/wiki/Screenshots-en)
+
+[Windows initialization repair for main (0.13.1/schema21)](https://github.com/aniziusz/hwi4u/wiki/Windows-initialization-en)

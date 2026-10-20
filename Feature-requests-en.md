@@ -1,6 +1,6 @@
 # Feature requests
 
-Document ID: HWI4U-WIKI-FEATURES · Version: 3 · 2026-10-20
+Document ID: HWI4U-WIKI-FEATURES · Version: 4 · 2026-10-20
 
 [Project](https://github.com/users/aniziusz/projects/1) · [Issues](https://github.com/aniziusz/hwi4u/issues) · [Tracking guide](https://github.com/aniziusz/hwi4u/wiki/Tracking-en)
 
@@ -48,11 +48,11 @@ Document ID: HWI4U-WIKI-FEATURES · Version: 3 · 2026-10-20
 | FR-040 | Physical cable routes across rooms, floors, walls and conduits | Backlog | [#45](https://github.com/aniziusz/hwi4u/issues/45) |
 | FR-041 | Extended traffic-light rating based on device state | Backlog | [#46](https://github.com/aniziusz/hwi4u/issues/46) |
 | FR-042 | Device-name suggestions from manufacturer, model and device type | Backlog | [#47](https://github.com/aniziusz/hwi4u/issues/47) |
-| FR-043 | Consistent mandatory-source markers and save guidance | Backlog | [#48](https://github.com/aniziusz/hwi4u/issues/48) |
+| FR-043 | Consistent mandatory-source markers and save guidance | Review — 0.19.0 TEST | [#48](https://github.com/aniziusz/hwi4u/issues/48) |
 | FR-044 | Collapsible Lifecycle dates section | Backlog | [#49](https://github.com/aniziusz/hwi4u/issues/49) |
-| FR-045 | Optimise implementation runs and test scheduling (project process) | Backlog | [#50](https://github.com/aniziusz/hwi4u/issues/50) |
+| FR-045 | Optimise implementation runs and test scheduling (project process) | Review — 0.19.0 TEST | [#50](https://github.com/aniziusz/hwi4u/issues/50) |
 | FR-046 | Classic File, Edit, View, Tools, Help menus; no ribbon | Backlog | [#51](https://github.com/aniziusz/hwi4u/issues/51) |
-| FR-047 | Maintainable external language catalogues for UI text and descriptions | Backlog | [#52](https://github.com/aniziusz/hwi4u/issues/52) |
+| FR-047 | Maintainable external language catalogues for UI text and descriptions | Review — 0.19.0 TEST | [#52](https://github.com/aniziusz/hwi4u/issues/52) |
 | FR-048 | Export selected device records to Excel-compatible XLSX via command and GUI | Backlog | [#53](https://github.com/aniziusz/hwi4u/issues/53) |
 | FR-049 | Explore and prepare a web interface for HWI4U | Backlog | [#54](https://github.com/aniziusz/hwi4u/issues/54) |
 | FR-050 | Basic/details device view with agreed property priorities | Backlog | [#55](https://github.com/aniziusz/hwi4u/issues/55) |

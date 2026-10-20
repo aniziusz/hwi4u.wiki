@@ -1,6 +1,6 @@
 # Funkcióigények
 
-Document ID: HWI4U-WIKI-FEATURES · Version: 3 · 2026-10-20
+Document ID: HWI4U-WIKI-FEATURES · Version: 4 · 2026-10-20
 
 [Project](https://github.com/users/aniziusz/projects/1) · [Issues](https://github.com/aniziusz/hwi4u/issues) · [Tracking guide](https://github.com/aniziusz/hwi4u/wiki/Tracking-hu)
 
@@ -48,11 +48,11 @@ Document ID: HWI4U-WIKI-FEATURES · Version: 3 · 2026-10-20
 | FR-040 | Fizikai kábelnyomvonal szobákon, szinteken, falakon és védőcsöveken át | Backlog | [#45](https://github.com/aniziusz/hwi4u/issues/45) |
 | FR-041 | Bővített jelzőlámpás értékelés az eszköz állapota alapján | Backlog | [#46](https://github.com/aniziusz/hwi4u/issues/46) |
 | FR-042 | Eszköznévjavaslat gyártó, modell és eszköztípus alapján | Backlog | [#47](https://github.com/aniziusz/hwi4u/issues/47) |
-| FR-043 | Kötelező eszközforrás egyértelmű jelölése és mentési segítség | Backlog | [#48](https://github.com/aniziusz/hwi4u/issues/48) |
+| FR-043 | Kötelező eszközforrás egyértelmű jelölése és mentési segítség | Review — 0.19.0 TEST | [#48](https://github.com/aniziusz/hwi4u/issues/48) |
 | FR-044 | Összecsukható Életciklusdátumok szakasz | Backlog | [#49](https://github.com/aniziusz/hwi4u/issues/49) |
-| FR-045 | Megvalósítási futások és tesztütemezés optimalizálása (projektfolyamat) | Backlog | [#50](https://github.com/aniziusz/hwi4u/issues/50) |
+| FR-045 | Megvalósítási futások és tesztütemezés optimalizálása (projektfolyamat) | Review — 0.19.0 TEST | [#50](https://github.com/aniziusz/hwi4u/issues/50) |
 | FR-046 | Klasszikus Fájl, Szerkesztés, Nézet, Eszközök, Súgó menü; szalag nélkül | Backlog | [#51](https://github.com/aniziusz/hwi4u/issues/51) |
-| FR-047 | Karbantartható külső nyelvi katalógus felirathoz és leíráshoz | Backlog | [#52](https://github.com/aniziusz/hwi4u/issues/52) |
+| FR-047 | Karbantartható külső nyelvi katalógus felirathoz és leíráshoz | Review — 0.19.0 TEST | [#52](https://github.com/aniziusz/hwi4u/issues/52) |
 | FR-048 | Kijelölt eszközök Excel-kompatibilis XLSX exportja parancsból és GUI-ból | Backlog | [#53](https://github.com/aniziusz/hwi4u/issues/53) |
 | FR-049 | HWI4U webfelület lehetőségeinek előkészítése | Backlog | [#54](https://github.com/aniziusz/hwi4u/issues/54) |
 | FR-050 | Alap-/részletes nézet egyeztetett mezőprioritásokkal | Backlog | [#55](https://github.com/aniziusz/hwi4u/issues/55) |

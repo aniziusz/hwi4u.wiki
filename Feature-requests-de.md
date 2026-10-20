@@ -1,6 +1,6 @@
 # Funktionsanforderungen
 
-Document ID: HWI4U-WIKI-FEATURES · Version: 3 · 2026-10-20
+Document ID: HWI4U-WIKI-FEATURES · Version: 4 · 2026-10-20
 
 [Project](https://github.com/users/aniziusz/projects/1) · [Issues](https://github.com/aniziusz/hwi4u/issues) · [Tracking guide](https://github.com/aniziusz/hwi4u/wiki/Tracking-de)
 
@@ -48,11 +48,11 @@ Document ID: HWI4U-WIKI-FEATURES · Version: 3 · 2026-10-20
 | FR-040 | Physische Kabelwege durch Räume, Etagen, Wände und Leerrohre | Backlog | [#45](https://github.com/aniziusz/hwi4u/issues/45) |
 | FR-041 | Erweitertes Ampel-Bewertungssystem anhand des Gerätestatus | Backlog | [#46](https://github.com/aniziusz/hwi4u/issues/46) |
 | FR-042 | Gerätenamenvorschläge aus Hersteller, Modell und Gerätetyp | Backlog | [#47](https://github.com/aniziusz/hwi4u/issues/47) |
-| FR-043 | Einheitliche Pflichtkennzeichnung und Hilfe für Gerätequellen | Backlog | [#48](https://github.com/aniziusz/hwi4u/issues/48) |
+| FR-043 | Einheitliche Pflichtkennzeichnung und Hilfe für Gerätequellen | Review — 0.19.0 TEST | [#48](https://github.com/aniziusz/hwi4u/issues/48) |
 | FR-044 | Einklappbarer Bereich Lebenszyklusdaten | Backlog | [#49](https://github.com/aniziusz/hwi4u/issues/49) |
-| FR-045 | Implementierungsläufe und Testplanung optimieren (Projektprozess) | Backlog | [#50](https://github.com/aniziusz/hwi4u/issues/50) |
+| FR-045 | Implementierungsläufe und Testplanung optimieren (Projektprozess) | Review — 0.19.0 TEST | [#50](https://github.com/aniziusz/hwi4u/issues/50) |
 | FR-046 | Klassische Menüs Datei, Bearbeiten, Ansicht, Werkzeuge, Hilfe; kein Ribbon | Backlog | [#51](https://github.com/aniziusz/hwi4u/issues/51) |
-| FR-047 | Wartbare externe Sprachkataloge für UI-Texte und Beschreibungen | Backlog | [#52](https://github.com/aniziusz/hwi4u/issues/52) |
+| FR-047 | Wartbare externe Sprachkataloge für UI-Texte und Beschreibungen | Review — 0.19.0 TEST | [#52](https://github.com/aniziusz/hwi4u/issues/52) |
 | FR-048 | Ausgewählte Gerätedaten per Befehl und GUI als Excel-kompatibles XLSX exportieren | Backlog | [#53](https://github.com/aniziusz/hwi4u/issues/53) |
 | FR-049 | Weboberfläche für HWI4U untersuchen und vorbereiten | Backlog | [#54](https://github.com/aniziusz/hwi4u/issues/54) |
 | FR-050 | Basis-/Detailansicht mit abgestimmten Eigenschaftsprioritäten | Backlog | [#55](https://github.com/aniziusz/hwi4u/issues/55) |

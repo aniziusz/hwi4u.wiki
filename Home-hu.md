@@ -1,6 +1,6 @@
 # HWI4U-dokumentáció
 
-Document ID: HWI4U-WIKI-HOME · Version: 1 · 2026-10-20
+Document ID: HWI4U-WIKI-HOME · Version: 2 · 2026-10-20
 
 [English](https://github.com/aniziusz/hwi4u/wiki/Home-en) · [Deutsch](https://github.com/aniziusz/hwi4u/wiki/Home-de) · [Magyar](https://github.com/aniziusz/hwi4u/wiki/Home-hu)
 
@@ -31,6 +31,6 @@ Nyilvános dokumentációs pillanatkép **0.18.0**-hoz. Alapértelmezett ág ré
 
 Navigációs fa kiemeli a csempét; mezők a rendelkezésre álló szélességhez rendeződnek. Gyártó, modell és sorozatszám a hely felett.
 
-![HWI4U 0.18.0 — fictional demonstration](https://raw.githubusercontent.com/wiki/aniziusz/hwi4u/images/hwi4u-0.18.0-desktop.png)
+[![HWI4U 0.18.0 — fictional demonstration](https://raw.githubusercontent.com/wiki/aniziusz/hwi4u/images/hwi4u-0.18.0-desktop.png)](https://raw.githubusercontent.com/wiki/aniziusz/hwi4u/images/hwi4u-0.18.0-desktop.png)
 
 [HWI4U-képernyőképek](https://github.com/aniziusz/hwi4u/wiki/Screenshots-hu)

@@ -8,6 +8,6 @@ Hardware inventory database client
 
 Reference software documentation: **0.18.0**, source revision [`c5afa99`](https://github.com/aniziusz/hwi4u/tree/c5afa997561d8ddf503ae4e1cc6993277d35baed). The repository default branch may be older. Private inventory, drawings, evidence and credentials are not published here.
 
-![HWI4U 0.18.0 — actual application with fictional data](https://raw.githubusercontent.com/wiki/aniziusz/hwi4u/images/hwi4u-0.18.0-desktop.png)
+[![HWI4U 0.18.0 — actual application with fictional data](https://raw.githubusercontent.com/wiki/aniziusz/hwi4u/images/hwi4u-0.18.0-desktop.png)](https://raw.githubusercontent.com/wiki/aniziusz/hwi4u/images/hwi4u-0.18.0-desktop.png)
 
 [Screenshots — English](https://github.com/aniziusz/hwi4u/wiki/Screenshots-en) · [Deutsch](https://github.com/aniziusz/hwi4u/wiki/Screenshots-de) · [Magyar](https://github.com/aniziusz/hwi4u/wiki/Screenshots-hu)

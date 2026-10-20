@@ -1,8 +1,6 @@
 # Funktionsanforderungen
 
-Document ID: HWI4U-WIKI-FEATURES · Version: 6 · 2026-10-20
-
-[Project](https://github.com/users/aniziusz/projects/1) · [Issues](https://github.com/aniziusz/hwi4u/issues) · [Tracking guide](https://github.com/aniziusz/hwi4u/wiki/Tracking-de)
+Document ID: HWI4U-WIKI-FEATURES · Version: 7 · 2026-10-20
 
 | FR ID | Funktionsanforderungen | Status | Issue |
 |---|---|---|---|
@@ -59,6 +57,12 @@ Document ID: HWI4U-WIKI-FEATURES · Version: 6 · 2026-10-20
 | FR-051 | Mehrere Tags je Gerät | Review — 0.21.0 TEST | [#56](https://github.com/aniziusz/hwi4u/issues/56) |
 | FR-052 | Speichern und Verwerfen im Vollfenster-Editor neu platzieren | Review — 0.20.0 TEST | [#58](https://github.com/aniziusz/hwi4u/issues/58) |
 | FR-053 | Bestehende Einträge durch ausdrücklichen Anzeige-/Bearbeitungsmodus schützen | Review — 0.20.0 TEST | [#59](https://github.com/aniziusz/hwi4u/issues/59) |
+
+Pflegeregel: Übersichtstabelle direkt nach Titel und Dokumentmetadaten halten. Versionshinweise, Statuserläuterungen und Historie darunter platzieren.
+
+
+[Project](https://github.com/users/aniziusz/projects/1) · [Issues](https://github.com/aniziusz/hwi4u/issues) · [Tracking guide](https://github.com/aniziusz/hwi4u/wiki/Tracking-de)
+
 
 Öffentlicher Snapshot. Arbeitsstatus in Issues/Projects; aktualisierte Markdown-/JSON-Kopien für Offline-Nutzung exportieren. Priorität/Zielversion nicht abgeleitet. Private Projektunterlagen nicht veröffentlicht.
 

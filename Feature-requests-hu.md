@@ -1,8 +1,6 @@
 # Funkcióigények
 
-Document ID: HWI4U-WIKI-FEATURES · Version: 6 · 2026-10-20
-
-[Project](https://github.com/users/aniziusz/projects/1) · [Issues](https://github.com/aniziusz/hwi4u/issues) · [Tracking guide](https://github.com/aniziusz/hwi4u/wiki/Tracking-hu)
+Document ID: HWI4U-WIKI-FEATURES · Version: 7 · 2026-10-20
 
 | FR ID | Funkcióigények | Status | Issue |
 |---|---|---|---|
@@ -59,6 +57,12 @@ Document ID: HWI4U-WIKI-FEATURES · Version: 6 · 2026-10-20
 | FR-051 | Több címke eszközönként | Review — 0.21.0 TEST | [#56](https://github.com/aniziusz/hwi4u/issues/56) |
 | FR-052 | Mentés és elvetés áthelyezése a teljes ablakos szerkesztőben | Review — 0.20.0 TEST | [#58](https://github.com/aniziusz/hwi4u/issues/58) |
 | FR-053 | Meglévő rekordok védelme külön Megtekintés / Szerkesztés móddal | Review — 0.20.0 TEST | [#59](https://github.com/aniziusz/hwi4u/issues/59) |
+
+Karbantartási szabály: az összefoglaló táblázat közvetlenül a cím és dokumentum-metaadatok után legyen. Kiadási megjegyzés, állapotmagyarázat és előzmény alá kerüljön.
+
+
+[Project](https://github.com/users/aniziusz/projects/1) · [Issues](https://github.com/aniziusz/hwi4u/issues) · [Tracking guide](https://github.com/aniziusz/hwi4u/wiki/Tracking-hu)
+
 
 Nyilvános pillanatkép. Aktuális állapot Issues/Projects-ben; Markdown/JSON offline másolat frissítendő. Prioritás/célverzió nem kitalált. Privát projektadat nem publikált.
 

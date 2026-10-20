@@ -1,8 +1,6 @@
 # Feature requests
 
-Document ID: HWI4U-WIKI-FEATURES · Version: 6 · 2026-10-20
-
-[Project](https://github.com/users/aniziusz/projects/1) · [Issues](https://github.com/aniziusz/hwi4u/issues) · [Tracking guide](https://github.com/aniziusz/hwi4u/wiki/Tracking-en)
+Document ID: HWI4U-WIKI-FEATURES · Version: 7 · 2026-10-20
 
 | FR ID | Feature requests | Status | Issue |
 |---|---|---|---|
@@ -59,6 +57,12 @@ Document ID: HWI4U-WIKI-FEATURES · Version: 6 · 2026-10-20
 | FR-051 | Multiple tags per device | Review — 0.21.0 TEST | [#56](https://github.com/aniziusz/hwi4u/issues/56) |
 | FR-052 | Relocate Save changes and Cancel changes in full-window editor | Review — 0.20.0 TEST | [#58](https://github.com/aniziusz/hwi4u/issues/58) |
 | FR-053 | Protect existing records with explicit View / Edit mode | Review — 0.20.0 TEST | [#59](https://github.com/aniziusz/hwi4u/issues/59) |
+
+Maintenance rule: keep the summary table directly after the title and document metadata. Place release notes, status explanations and history below it.
+
+
+[Project](https://github.com/users/aniziusz/projects/1) · [Issues](https://github.com/aniziusz/hwi4u/issues) · [Tracking guide](https://github.com/aniziusz/hwi4u/wiki/Tracking-en)
+
 
 Public-safe snapshot. GitHub Issues/Projects hold the working status; export updated Markdown/JSON snapshots for offline use. Priority and target release are not inferred. Detailed private project records are not published.
 

@@ -1,6 +1,8 @@
 # Névjavaslatok és címkék
 
-Document ID: HWI4U-NAMES-TAGS · Version: 1 · 2026-10-20
+Document ID: HWI4U-NAMES-TAGS · Version: 2 · 2026-10-21
+
+[**Aktuálisan elfogadott éles verzió — T70 · 2026-10-21**](https://github.com/aniziusz/hwi4u/wiki/Production-021-hu)
 
 FR-042 és FR-051 · 0.21.0 TEST · 26-os séma. A szabályokat a felhasználó 2026-10-20-án jóváhagyta. Az éles változat 0.18.0 marad. A felhasználó elfogadta a 0.20.0 TEST-et; ez nem jelenti az új jelölt vagy a TEST-adatok éles átvételét. A régebbi útmutatórészek megtartják verziójukat; a nevek/címkék aktuális leírása ez a dokumentum.
 

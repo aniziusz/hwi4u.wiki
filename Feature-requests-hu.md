@@ -1,6 +1,6 @@
 # Funkcióigények
 
-Document ID: HWI4U-WIKI-FEATURES · Version: 7 · 2026-10-20
+Document ID: HWI4U-WIKI-FEATURES · Version: 8 · 2026-10-21
 
 | FR ID | Funkcióigények | Status | Issue |
 |---|---|---|---|
@@ -45,18 +45,22 @@ Document ID: HWI4U-WIKI-FEATURES · Version: 7 · 2026-10-20
 | FR-039 | Megjelenés, firmware/OS biztonsági támogatás vége, hardverszerviz vége, gyártás vége és garancialejárat | Done | [#44](https://github.com/aniziusz/hwi4u/issues/44) |
 | FR-040 | Fizikai kábelnyomvonal szobákon, szinteken, falakon és védőcsöveken át | Backlog | [#45](https://github.com/aniziusz/hwi4u/issues/45) |
 | FR-041 | Bővített jelzőlámpás értékelés az eszköz állapota alapján | Backlog | [#46](https://github.com/aniziusz/hwi4u/issues/46) |
-| FR-042 | Eszköznévjavaslat gyártó, modell és eszköztípus alapján | Review — 0.21.0 TEST | [#47](https://github.com/aniziusz/hwi4u/issues/47) |
-| FR-043 | Kötelező eszközforrás egyértelmű jelölése és mentési segítség | Review — 0.19.0 TEST | [#48](https://github.com/aniziusz/hwi4u/issues/48) |
-| FR-044 | Összecsukható Életciklusdátumok szakasz | Review — 0.20.0 TEST | [#49](https://github.com/aniziusz/hwi4u/issues/49) |
-| FR-045 | Megvalósítási futások és tesztütemezés optimalizálása (projektfolyamat) | Review — 0.19.0 TEST | [#50](https://github.com/aniziusz/hwi4u/issues/50) |
-| FR-046 | Klasszikus Fájl, Szerkesztés, Nézet, Eszközök, Súgó menü; szalag nélkül | Review — 0.20.0 TEST | [#51](https://github.com/aniziusz/hwi4u/issues/51) |
-| FR-047 | Karbantartható külső nyelvi katalógus felirathoz és leíráshoz | Review — 0.19.0 TEST | [#52](https://github.com/aniziusz/hwi4u/issues/52) |
+| FR-042 | Eszköznévjavaslat gyártó, modell és eszköztípus alapján | Éles kiadás0.21.0 — T70 | [#47](https://github.com/aniziusz/hwi4u/issues/47) |
+| FR-043 | Kötelező eszközforrás egyértelmű jelölése és mentési segítség | Éles kiadás0.21.0 — T70 | [#48](https://github.com/aniziusz/hwi4u/issues/48) |
+| FR-044 | Összecsukható Életciklusdátumok szakasz | Éles kiadás0.21.0 — T70 | [#49](https://github.com/aniziusz/hwi4u/issues/49) |
+| FR-045 | Megvalósítási futások és tesztütemezés optimalizálása (projektfolyamat) | Éles kiadás0.21.0 — T70 | [#50](https://github.com/aniziusz/hwi4u/issues/50) |
+| FR-046 | Klasszikus Fájl, Szerkesztés, Nézet, Eszközök, Súgó menü; szalag nélkül | Éles kiadás0.21.0 — T70 | [#51](https://github.com/aniziusz/hwi4u/issues/51) |
+| FR-047 | Karbantartható külső nyelvi katalógus felirathoz és leíráshoz | Éles kiadás0.21.0 — T70 | [#52](https://github.com/aniziusz/hwi4u/issues/52) |
 | FR-048 | Kijelölt eszközök Excel-kompatibilis XLSX exportja parancsból és GUI-ból | Backlog | [#53](https://github.com/aniziusz/hwi4u/issues/53) |
 | FR-049 | HWI4U webfelület lehetőségeinek előkészítése | Backlog | [#54](https://github.com/aniziusz/hwi4u/issues/54) |
-| FR-050 | Alap-/részletes nézet egyeztetett mezőprioritásokkal | Review — 0.20.0 TEST | [#55](https://github.com/aniziusz/hwi4u/issues/55) |
-| FR-051 | Több címke eszközönként | Review — 0.21.0 TEST | [#56](https://github.com/aniziusz/hwi4u/issues/56) |
-| FR-052 | Mentés és elvetés áthelyezése a teljes ablakos szerkesztőben | Review — 0.20.0 TEST | [#58](https://github.com/aniziusz/hwi4u/issues/58) |
-| FR-053 | Meglévő rekordok védelme külön Megtekintés / Szerkesztés móddal | Review — 0.20.0 TEST | [#59](https://github.com/aniziusz/hwi4u/issues/59) |
+| FR-050 | Alap-/részletes nézet egyeztetett mezőprioritásokkal | Éles kiadás0.21.0 — T70 | [#55](https://github.com/aniziusz/hwi4u/issues/55) |
+| FR-051 | Több címke eszközönként | Éles kiadás0.21.0 — T70 | [#56](https://github.com/aniziusz/hwi4u/issues/56) |
+| FR-052 | Mentés és elvetés áthelyezése a teljes ablakos szerkesztőben | Éles kiadás0.21.0 — T70 | [#58](https://github.com/aniziusz/hwi4u/issues/58) |
+| FR-053 | Meglévő rekordok védelme külön Megtekintés / Szerkesztés móddal | Éles kiadás0.21.0 — T70 | [#59](https://github.com/aniziusz/hwi4u/issues/59) |
+
+### Aktuálisan elfogadott éles verzió — T70 · 2026-10-21
+[0.21.0 production](https://github.com/aniziusz/hwi4u/wiki/Production-021-hu)
+
 
 Karbantartási szabály: az összefoglaló táblázat közvetlenül a cím és dokumentum-metaadatok után legyen. Kiadási megjegyzés, állapotmagyarázat és előzmény alá kerüljön.
 

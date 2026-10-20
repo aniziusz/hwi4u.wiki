@@ -1,6 +1,8 @@
 # Name suggestions and tags
 
-Document ID: HWI4U-NAMES-TAGS · Version: 1 · 2026-10-20
+Document ID: HWI4U-NAMES-TAGS · Version: 2 · 2026-10-21
+
+[**Current accepted production release — T70 · 2026-10-21**](https://github.com/aniziusz/hwi4u/wiki/Production-021-en)
 
 FR-042 and FR-051 · 0.21.0 TEST · schema 26. User-approved rules, 2026-10-20. Production remains 0.18.0. The user accepted 0.20.0 TEST; that does not promote this new candidate or its data. Older guide sections retain their release context; this document is current for names/tags.
 

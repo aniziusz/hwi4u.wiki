@@ -1,6 +1,6 @@
 # Funktionsanforderungen
 
-Document ID: HWI4U-WIKI-FEATURES · Version: 7 · 2026-10-20
+Document ID: HWI4U-WIKI-FEATURES · Version: 8 · 2026-10-21
 
 | FR ID | Funktionsanforderungen | Status | Issue |
 |---|---|---|---|
@@ -45,18 +45,22 @@ Document ID: HWI4U-WIKI-FEATURES · Version: 7 · 2026-10-20
 | FR-039 | Marktstart, Ende Firmware-/OS-Sicherheitsupdates, Ende Hardware-Service, Produktionsende und Garantieablauf | Done | [#44](https://github.com/aniziusz/hwi4u/issues/44) |
 | FR-040 | Physische Kabelwege durch Räume, Etagen, Wände und Leerrohre | Backlog | [#45](https://github.com/aniziusz/hwi4u/issues/45) |
 | FR-041 | Erweitertes Ampel-Bewertungssystem anhand des Gerätestatus | Backlog | [#46](https://github.com/aniziusz/hwi4u/issues/46) |
-| FR-042 | Gerätenamenvorschläge aus Hersteller, Modell und Gerätetyp | Review — 0.21.0 TEST | [#47](https://github.com/aniziusz/hwi4u/issues/47) |
-| FR-043 | Einheitliche Pflichtkennzeichnung und Hilfe für Gerätequellen | Review — 0.19.0 TEST | [#48](https://github.com/aniziusz/hwi4u/issues/48) |
-| FR-044 | Einklappbarer Bereich Lebenszyklusdaten | Review — 0.20.0 TEST | [#49](https://github.com/aniziusz/hwi4u/issues/49) |
-| FR-045 | Implementierungsläufe und Testplanung optimieren (Projektprozess) | Review — 0.19.0 TEST | [#50](https://github.com/aniziusz/hwi4u/issues/50) |
-| FR-046 | Klassische Menüs Datei, Bearbeiten, Ansicht, Werkzeuge, Hilfe; kein Ribbon | Review — 0.20.0 TEST | [#51](https://github.com/aniziusz/hwi4u/issues/51) |
-| FR-047 | Wartbare externe Sprachkataloge für UI-Texte und Beschreibungen | Review — 0.19.0 TEST | [#52](https://github.com/aniziusz/hwi4u/issues/52) |
+| FR-042 | Gerätenamenvorschläge aus Hersteller, Modell und Gerätetyp | Produktiv freigegeben in0.21.0 — T70 | [#47](https://github.com/aniziusz/hwi4u/issues/47) |
+| FR-043 | Einheitliche Pflichtkennzeichnung und Hilfe für Gerätequellen | Produktiv freigegeben in0.21.0 — T70 | [#48](https://github.com/aniziusz/hwi4u/issues/48) |
+| FR-044 | Einklappbarer Bereich Lebenszyklusdaten | Produktiv freigegeben in0.21.0 — T70 | [#49](https://github.com/aniziusz/hwi4u/issues/49) |
+| FR-045 | Implementierungsläufe und Testplanung optimieren (Projektprozess) | Produktiv freigegeben in0.21.0 — T70 | [#50](https://github.com/aniziusz/hwi4u/issues/50) |
+| FR-046 | Klassische Menüs Datei, Bearbeiten, Ansicht, Werkzeuge, Hilfe; kein Ribbon | Produktiv freigegeben in0.21.0 — T70 | [#51](https://github.com/aniziusz/hwi4u/issues/51) |
+| FR-047 | Wartbare externe Sprachkataloge für UI-Texte und Beschreibungen | Produktiv freigegeben in0.21.0 — T70 | [#52](https://github.com/aniziusz/hwi4u/issues/52) |
 | FR-048 | Ausgewählte Gerätedaten per Befehl und GUI als Excel-kompatibles XLSX exportieren | Backlog | [#53](https://github.com/aniziusz/hwi4u/issues/53) |
 | FR-049 | Weboberfläche für HWI4U untersuchen und vorbereiten | Backlog | [#54](https://github.com/aniziusz/hwi4u/issues/54) |
-| FR-050 | Basis-/Detailansicht mit abgestimmten Eigenschaftsprioritäten | Review — 0.20.0 TEST | [#55](https://github.com/aniziusz/hwi4u/issues/55) |
-| FR-051 | Mehrere Tags je Gerät | Review — 0.21.0 TEST | [#56](https://github.com/aniziusz/hwi4u/issues/56) |
-| FR-052 | Speichern und Verwerfen im Vollfenster-Editor neu platzieren | Review — 0.20.0 TEST | [#58](https://github.com/aniziusz/hwi4u/issues/58) |
-| FR-053 | Bestehende Einträge durch ausdrücklichen Anzeige-/Bearbeitungsmodus schützen | Review — 0.20.0 TEST | [#59](https://github.com/aniziusz/hwi4u/issues/59) |
+| FR-050 | Basis-/Detailansicht mit abgestimmten Eigenschaftsprioritäten | Produktiv freigegeben in0.21.0 — T70 | [#55](https://github.com/aniziusz/hwi4u/issues/55) |
+| FR-051 | Mehrere Tags je Gerät | Produktiv freigegeben in0.21.0 — T70 | [#56](https://github.com/aniziusz/hwi4u/issues/56) |
+| FR-052 | Speichern und Verwerfen im Vollfenster-Editor neu platzieren | Produktiv freigegeben in0.21.0 — T70 | [#58](https://github.com/aniziusz/hwi4u/issues/58) |
+| FR-053 | Bestehende Einträge durch ausdrücklichen Anzeige-/Bearbeitungsmodus schützen | Produktiv freigegeben in0.21.0 — T70 | [#59](https://github.com/aniziusz/hwi4u/issues/59) |
+
+### Aktuell akzeptierte Produktivversion — T70 · 2026-10-21
+[0.21.0 production](https://github.com/aniziusz/hwi4u/wiki/Production-021-de)
+
 
 Pflegeregel: Übersichtstabelle direkt nach Titel und Dokumentmetadaten halten. Versionshinweise, Statuserläuterungen und Historie darunter platzieren.
 

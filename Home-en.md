@@ -1,6 +1,8 @@
 # HWI4U documentation
 
-Document ID: HWI4U-WIKI-HOME · Version: 3 · 2026-10-20
+Document ID: HWI4U-WIKI-HOME · Version: 4 · 2026-10-21
+
+[**Current accepted production release — T70 · 2026-10-21**](https://github.com/aniziusz/hwi4u/wiki/Production-021-en)
 
 [English](https://github.com/aniziusz/hwi4u/wiki/Home-en) · [Deutsch](https://github.com/aniziusz/hwi4u/wiki/Home-de) · [Magyar](https://github.com/aniziusz/hwi4u/wiki/Home-hu)
 

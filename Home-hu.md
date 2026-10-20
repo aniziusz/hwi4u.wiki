@@ -26,3 +26,11 @@ Nyilvános dokumentációs pillanatkép **0.18.0**-hoz. Alapértelmezett ág ré
 | Tracking | [Tracking](https://github.com/aniziusz/hwi4u/wiki/Tracking-hu) |
 
 [Source repository](https://github.com/aniziusz/hwi4u) · [Tracker maintenance](https://github.com/aniziusz/hwi4u/wiki/Tracking-hu)
+
+## Adaptív asztali szerkesztő
+
+Navigációs fa kiemeli a csempét; mezők a rendelkezésre álló szélességhez rendeződnek. Gyártó, modell és sorozatszám a hely felett.
+
+![HWI4U 0.18.0 — fictional demonstration](https://raw.githubusercontent.com/wiki/aniziusz/hwi4u/images/hwi4u-0.18.0-desktop.png)
+
+[HWI4U-képernyőképek](https://github.com/aniziusz/hwi4u/wiki/Screenshots-hu)

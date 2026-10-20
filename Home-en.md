@@ -26,3 +26,11 @@ Public source documentation snapshot for **0.18.0**. The default repository bran
 | Tracking | [Tracking](https://github.com/aniziusz/hwi4u/wiki/Tracking-en) |
 
 [Source repository](https://github.com/aniziusz/hwi4u) · [Tracker maintenance](https://github.com/aniziusz/hwi4u/wiki/Tracking-en)
+
+## Adaptive desktop editor
+
+The section tree highlights the selected tile while the fields arrange across the available width. Manufacturer, model and serial number are above Location.
+
+![HWI4U 0.18.0 — fictional demonstration](https://raw.githubusercontent.com/wiki/aniziusz/hwi4u/images/hwi4u-0.18.0-desktop.png)
+
+[HWI4U screenshots](https://github.com/aniziusz/hwi4u/wiki/Screenshots-en)

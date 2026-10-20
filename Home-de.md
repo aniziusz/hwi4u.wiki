@@ -26,3 +26,11 @@ Document ID: HWI4U-WIKI-HOME · Version: 1 · 2026-10-20
 | Tracking | [Tracking](https://github.com/aniziusz/hwi4u/wiki/Tracking-de) |
 
 [Source repository](https://github.com/aniziusz/hwi4u) · [Tracker maintenance](https://github.com/aniziusz/hwi4u/wiki/Tracking-de)
+
+## Adaptiver Desktopeditor
+
+Navigationsbaum hebt die ausgewählte Kachel hervor; Felder nutzen die verfügbare Breite. Hersteller, Modell und Seriennummer stehen über Standort.
+
+![HWI4U 0.18.0 — fictional demonstration](https://raw.githubusercontent.com/wiki/aniziusz/hwi4u/images/hwi4u-0.18.0-desktop.png)
+
+[HWI4U-Bildschirmfotos](https://github.com/aniziusz/hwi4u/wiki/Screenshots-de)

@@ -8,3 +8,5 @@
 - [Projects table/board](https://github.com/users/aniziusz/projects/1)
 - [Issues](https://github.com/aniziusz/hwi4u/issues)
 - [Source](https://github.com/aniziusz/hwi4u)
+
+- [Screenshots](https://github.com/aniziusz/hwi4u/wiki/Screenshots-en)

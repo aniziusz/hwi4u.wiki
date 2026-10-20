@@ -11,3 +11,5 @@ Reference software documentation: **0.18.0**, source revision [`c5afa99`](https:
 [![HWI4U 0.18.0 — actual application with fictional data](https://raw.githubusercontent.com/wiki/aniziusz/hwi4u/images/hwi4u-0.18.0-desktop.png)](https://raw.githubusercontent.com/wiki/aniziusz/hwi4u/images/hwi4u-0.18.0-desktop.png)
 
 [Screenshots — English](https://github.com/aniziusz/hwi4u/wiki/Screenshots-en) · [Deutsch](https://github.com/aniziusz/hwi4u/wiki/Screenshots-de) · [Magyar](https://github.com/aniziusz/hwi4u/wiki/Screenshots-hu)
+
+[Windows0.21.1 EXE installer preview](https://github.com/aniziusz/hwi4u/wiki/Windows-installer-en)

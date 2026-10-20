@@ -1,6 +1,6 @@
 # Funktionsanforderungen
 
-Document ID: HWI4U-WIKI-FEATURES · Version: 8 · 2026-10-21
+Document ID: HWI4U-WIKI-FEATURES · Version: 9 · 2026-10-21
 
 | FR ID | Funktionsanforderungen | Status | Issue |
 |---|---|---|---|
@@ -57,6 +57,7 @@ Document ID: HWI4U-WIKI-FEATURES · Version: 8 · 2026-10-21
 | FR-051 | Mehrere Tags je Gerät | Produktiv freigegeben in0.21.0 — T70 | [#56](https://github.com/aniziusz/hwi4u/issues/56) |
 | FR-052 | Speichern und Verwerfen im Vollfenster-Editor neu platzieren | Produktiv freigegeben in0.21.0 — T70 | [#58](https://github.com/aniziusz/hwi4u/issues/58) |
 | FR-053 | Bestehende Einträge durch ausdrücklichen Anzeige-/Bearbeitungsmodus schützen | Produktiv freigegeben in0.21.0 — T70 | [#59](https://github.com/aniziusz/hwi4u/issues/59) |
+| FR-054 | Gebündelter Windows-EXE-Installer, Verknüpfungen und datenerhaltende Deinstallation | Review — 0.21.1 installer | [#64](https://github.com/aniziusz/hwi4u/issues/64) |
 
 ### Aktuell akzeptierte Produktivversion — T70 · 2026-10-21
 [0.21.0 production](https://github.com/aniziusz/hwi4u/wiki/Production-021-de)

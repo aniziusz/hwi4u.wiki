@@ -1,6 +1,8 @@
 # Windows initialization repair
 
-Document ID: HWI4U-WINDOWS-FIX · Version: 1 · 2026-10-20
+Document ID: HWI4U-WINDOWS-FIX · Version: 2 · 2026-10-21
+
+[**Windows installer preview ready — T71**](https://github.com/aniziusz/hwi4u/wiki/Windows-installer-en)
 
 This is a focused **0.13.1 / schema 21** repair based on main revision 30befe1. It does not import the later 0.21.0 TEST features or upgrade a newer inventory. Main previously contained 0.13.0, despite the wiki describing newer development branches. Use the fix/windows-init branch until reviewed and merged; a main ZIP does not contain this fix before merge. No migration/schema constraint is changed. Keep UUIDs, source metadata and TEST/production separation.
 

@@ -1,6 +1,6 @@
 # Feature requests
 
-Document ID: HWI4U-WIKI-FEATURES · Version: 8 · 2026-10-21
+Document ID: HWI4U-WIKI-FEATURES · Version: 9 · 2026-10-21
 
 | FR ID | Feature requests | Status | Issue |
 |---|---|---|---|
@@ -57,6 +57,7 @@ Document ID: HWI4U-WIKI-FEATURES · Version: 8 · 2026-10-21
 | FR-051 | Multiple tags per device | Released to production in 0.21.0 — T70 | [#56](https://github.com/aniziusz/hwi4u/issues/56) |
 | FR-052 | Relocate Save changes and Cancel changes in full-window editor | Released to production in 0.21.0 — T70 | [#58](https://github.com/aniziusz/hwi4u/issues/58) |
 | FR-053 | Protect existing records with explicit View / Edit mode | Released to production in 0.21.0 — T70 | [#59](https://github.com/aniziusz/hwi4u/issues/59) |
+| FR-054 | Bundled Windows EXE installer, shortcuts and data-preserving uninstall | Review — 0.21.1 installer | [#64](https://github.com/aniziusz/hwi4u/issues/64) |
 
 ### Current accepted production release — T70 · 2026-10-21
 [0.21.0 production](https://github.com/aniziusz/hwi4u/wiki/Production-021-en)

@@ -1,6 +1,8 @@
 # Windows-inicializálás javítása
 
-Document ID: HWI4U-WINDOWS-FIX · Version: 1 · 2026-10-20
+Document ID: HWI4U-WINDOWS-FIX · Version: 2 · 2026-10-21
+
+[**Windows-telepítő előzetes elkészült — T71**](https://github.com/aniziusz/hwi4u/wiki/Windows-installer-hu)
 
 Célzott **0.13.1 /21-es séma** javítás a main30befe1 alapján. Nem veszi át a későbbi0.21.0 TEST-funkciókat és nem frissít újabb leltárt. Main0.13.0-t tartalmazott, bár a wiki újabb fejlesztési ágakat ír le. Ellenőrzés/összeolvasztásig fix/windows-init ág használandó; előtte a main-ZIP nem tartalmazza. Nincs migráció-/sémakorlát-változás. UUID-k, forrásadatok és TEST/éles elválasztás megmarad.
 

@@ -12,3 +12,5 @@
 - [Screenshots](https://github.com/aniziusz/hwi4u/wiki/Screenshots-en)
 
 - [Windows main repair](https://github.com/aniziusz/hwi4u/wiki/Windows-initialization-en)
+
+* Windows EXE installer: [EN](Windows-installer-en) · [DE](Windows-installer-de) · [HU](Windows-installer-hu)

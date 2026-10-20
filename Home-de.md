@@ -1,6 +1,8 @@
 # HWI4U-Dokumentation
 
-Document ID: HWI4U-WIKI-HOME · Version: 4 · 2026-10-21
+Document ID: HWI4U-WIKI-HOME · Version: 5 · 2026-10-21
+
+[**Windows-Installer-Vorschau bereit — T71**](https://github.com/aniziusz/hwi4u/wiki/Windows-installer-de)
 
 [**Aktuell akzeptierte Produktivversion — T70 · 2026-10-21**](https://github.com/aniziusz/hwi4u/wiki/Production-021-de)
 

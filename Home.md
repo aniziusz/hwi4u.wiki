@@ -1,11 +1,9 @@
-# HWI4U documentation
+# HWI4U
 
-Document ID: HWI4U-WIKI-HOME · Version: 1 · 2026-10-20
+Hardware inventory database client
 
-Hardware inventory database client.
+## [English](https://github.com/aniziusz/hwi4u/wiki/Home-en) · [Deutsch](https://github.com/aniziusz/hwi4u/wiki/Home-de) · [Magyar](https://github.com/aniziusz/hwi4u/wiki/Home-hu)
 
-Public documentation and feature tracking for [aniziusz/hwi4u](https://github.com/aniziusz/hwi4u).
+### [Feature requests](https://github.com/aniziusz/hwi4u/wiki/Feature-requests-en) · [Projects table and board](https://github.com/users/aniziusz/projects/1) · [Issues](https://github.com/aniziusz/hwi4u/issues)
 
-English · Deutsch · Magyar
-
-This wiki contains public software guidance only. Private inventories, floor plans, device evidence and credentials are not published here.
+Reference software documentation: **0.18.0**, source revision [`c5afa99`](https://github.com/aniziusz/hwi4u/tree/c5afa997561d8ddf503ae4e1cc6993277d35baed). The repository default branch may be older. Private inventory, drawings, evidence and credentials are not published here.

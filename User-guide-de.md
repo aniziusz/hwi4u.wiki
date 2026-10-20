@@ -1,0 +1,39 @@
+# Anleitung
+
+Document ID: HWI4U-GUIDE · Version: 7 · 2026-10-19
+
+[FR-037/038/039 · 0.18.0 TEST · Lifecycle / Lebenszyklus / Életciklus](https://github.com/aniziusz/hwi4u/wiki/Lifecycle-de)
+
+[FR-036 · Manufacturer / Model / Serial number · 0.18.0 TEST](https://github.com/aniziusz/hwi4u/wiki/Identification-de)
+
+Aktuelle 0.18.0-Listensteuerung, Rollen und großes Layout ersetzen ältere Beschreibungen unten. [Aktuelle Anleitung](https://github.com/aniziusz/hwi4u/wiki/Workspace-de). FR-034 ist Duplikat vorhandener Suche, keine eigene Umsetzung.
+
+README lesen, neuen privaten Arbeitsbereich initialisieren. Produktion: manage.py run, TEST: manage.py test. Daten getrennt, kein automatischer Abgleich. manage.py refresh-test nur bewusst: Bestätigung und ältere Kopien bleiben. Gleichzeitiges Bearbeiten desselben Datensatzes vermeiden; veraltetes Speichern wird abgewiesen.
+
+Neues Gerät: eindeutiger beschreibender Name und Quellnotizen/gewählte Gerätequelle. UUID sowie Kurzkennung aus zwei Buchstaben/fünf Ziffern automatisch. Unicode-Namen max. 100 Zeichen; Groß-/Kleinschreibung/zusätzliche Leerzeichen unterscheiden keine Duplikate. Typ bestimmt Gruppe. Status ist Lebenszyklus, kein Onlinezustand. Unbekannte Daten nicht als Bekannt markieren; bekannte mit Kalender. Standorttext optional einzeilig, max. 200 Unicode-Zeichen. Geführte Eingabe ergänzt wiederverwendbare Orte und gerätespezifische Position; siehe Standortanleitung. Preis/Währung zusammen. Kaufort/Verkäufer getrennt vom Standort; Schreibvorschlag ändert nichts automatisch.
+
+Gerät speichern sichert vorher geprüfte Datenbankkopie und übernimmt Formular. Abbrechen stellt gespeicherten Stand wieder her. Ungespeichert: Speichern, Ungespeichertes verwerfen, Weiterbearbeiten. Verwerfen löscht keine gespeicherten Daten. Löschen nur bestätigt mit Vollsicherung; Kennungen/Historie bleiben reserviert, andere Geräte erhalten. Verknüpfte Ports/Geräte erfordern zuerst ausdrückliches Entfernen der Verbindungen. Baugruppen/Fakten per CLI; kein entsprechender GUI-Editor.
+
+Netzwerkidentität aufklappen: optional Hostname, tatsächliche Schnittstellen/MAC und mehrere IPv4/IPv6. Kein DNS-/DHCP-Schreiben oder Erkennen. Software, Schnittstellen, Protokolle aufklappbar; unterstützt/in Benutzung getrennt. Fähigkeit beweist keine Verbindung. Fehlende ungeprüfte Quellen warnen; geprüfte Angaben benötigen Belege/Datum. Neueste Herstellerfirmware beweist keine Installation. Typ erzeugt keine geprüften Fakten.
+
+Netzwerkverbindung zwischen gespeicherten Ports verschiedener Geräte: Medium, geplant/beobachtet/stillgelegt, Rate optional, Quellen. Sofort gespeichert mit Historie, kein Live-Diagramm. Mehrfachverbindungen/WLAN-Zuordnung dokumentierbar. Quellenbibliothek wiederverwendbar; neue/revidierte Quelle sofort gespeichert, Zuordnung erst mit übergeordnetem Formular. Alte Quellen und Quelltexte erhalten. Öffnen ausdrücklich, kein automatischer Download. PDFs/Bilder außerhalb SQLite.
+
+Suche umfasst Standort/IDs/Software/Netzwerte. Gruppen-/Typfilter: Teilwort tippen, Treffer wählen; Alle setzt zurück. Geschlossene Auswahl-/Datums-/Zahlenfelder ignorieren Mausradänderung und scrollen Formular. Geöffnete Listen/Kalender und Tastatur bleiben. Hoverhilfe/Info zeigen Bedeutung, Pfade, Version. Sprachwechsel erhält offene Werte; Nutzerdaten nicht übersetzen.
+
+Vollsicherung: geprüfte ZIP mit Datenbank und referenzierten Bildern/Handbüchern/Quellen. Automatische Datenbankkopie ohne Dateien. Unabhängig sichern, Wiederherstellung beachten. Update anwenden schützt offene Änderungen und startet getesteten Kandidaten; Abbrechen verschiebt Meldung ohne Datenverlust. Veröffentlichung und Produktionsfreigabe getrennt. KeePass-/OPNsense-/HA-Abgleich nicht implementiert.
+
+[Setup](https://github.com/aniziusz/hwi4u/wiki/Overview-de) · [Wiederherstellung](https://github.com/aniziusz/hwi4u/wiki/Recovery-de) · [CLI](https://github.com/aniziusz/hwi4u/wiki/Cli-de)
+
+[FR-025 · Guided location / Standort / Helyadat](https://github.com/aniziusz/hwi4u/wiki/Locations-de)
+
+[FR-028 · FR-012 · FR-029](https://github.com/aniziusz/hwi4u/wiki/Desktop-de)
+
+
+[FR-030/031/032/033/035 · 0.18.0 · TEST](https://github.com/aniziusz/hwi4u/wiki/Workspace-de)
+
+
+---
+
+Öffentlicher Dokumentationsstand für **0.18.0**. Standardbranch kann älter sein; exakter Quellstand auf der Wikistartseite. Kein privates Inventar/Belegmaterial enthalten.
+
+[Source / Quelle / Forrás](https://github.com/aniziusz/hwi4u/blob/c5afa997561d8ddf503ae4e1cc6993277d35baed/GUIDE.de.md) · [Home](https://github.com/aniziusz/hwi4u/wiki/Home-de)
